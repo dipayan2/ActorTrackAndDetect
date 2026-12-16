@@ -24,7 +24,9 @@ lazy val `akka-sample-cluster-scala` = project
       "com.lightbend.akka" %% "akka-diagnostics" % AkkaDiagnosticsVersion,
       "com.typesafe.akka" %% "akka-multi-node-testkit" % AkkaVersion % Test,
       "org.scalatest"     %% "scalatest" % ScalaTestVersion % Test,
-      "com.typesafe.akka" %% "akka-actor-testkit-typed" % AkkaVersion % Test),
+      "com.typesafe.akka" %% "akka-actor-testkit-typed" % AkkaVersion % Test,
+      "org.apache.commons" % "commons-math3" % "3.6.1",
+      "org.scalanlp" %% "breeze" % "2.1.0"),
     run / fork := true,
     // disable parallel tests
     Test / parallelExecution := false,
